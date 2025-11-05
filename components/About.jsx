@@ -4,7 +4,6 @@ import Image from 'next/image'
 const About = () => {
     return (
         <div className="about min-h-screen flex flex-col px-4 lg:px-20 z-10">
-            <div className='text-accent font-mono tracking-widest text-sm mb-4'>// about me</div>
             <div className="about-content w-full h-full flex flex-col lg:flex-row text-grey-700 items-center lg:items-center">
                 <div className="avatar-container w-full mb-10 lg:mb-0 lg:w-1/2 flex justify-center">
                     {/* Developer Illustration */}
@@ -97,13 +96,7 @@ const About = () => {
                 <div className="w-full lg:w-1/2 py-2 mt-10 lg:mt-0 lg:pl-6 flex flex-col gap-4">
                     <h1 className="text-5xl font-extrabold text-primary mb-2">Hey, I'm Abdallah.</h1>
                     <p className="text-base-200 text-xl text-left font-normal">
-                        A passionate <span className='font-bold'>Full Stack developer</span> who enjoys turning ideas into clean and functional websites.
-                    </p>
-                    <p className="text-base-200 text-xl text-left font-normal">
-                        I build modern web apps using <span className=' font-bold'>Next.js, React, Node.js, Express, and Tailwind CSS</span> focusing on performance and smooth user experience.
-                    </p>
-                    <p className="text-base-200 text-xl text-left font-normal">
-                        I love solving problems, learning new technologies, and bringing projects to life from concept to deployment.
+                        I’m a computer science student with hands-on experience in full-stack web development using React, Next.js, Node.js, Tailwind CSS, and MongoDB. Lately, I’ve been diving into the fields of AI and data science, expanding my skills in Python and SQL. I enjoy solving real problems through code, experimenting with new technologies, and learning how different parts of tech connect together. My goal is to grow as a developer who can build smart, impactful solutions across domains.
                     </p>
                 </div>
             </div>

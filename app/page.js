@@ -3,6 +3,8 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Skills from "@/components/Skills";
 import Portfolio from "@/components/Portfolio";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -11,9 +13,11 @@ export default function Home() {
       <div className="noise-overlay2"></div>
       <Navbar/>
       <Hero/>
+      <About/>
       <Skills/>
       <Portfolio/>
-      <About/>
+      <Contact/>
+      <Footer/>
     </div>
   );
 }
