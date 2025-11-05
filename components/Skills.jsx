@@ -5,6 +5,10 @@ import { RiJavascriptFill, RiHtml5Fill, RiTailwindCssFill, RiNodejsFill, RiNextj
 import { SiExpress } from "react-icons/si";
 import { BiLogoMongodb } from "react-icons/bi";
 import { RiGitBranchFill, RiGithubFill } from "react-icons/ri";
+import { RiPhpFill } from "react-icons/ri";
+import { SiMysql  } from "react-icons/si";
+import { SiPython  } from "react-icons/si";
+import { RiJavaFill } from "react-icons/ri";
 
 const items = [
   {
@@ -42,6 +46,22 @@ const items = [
   {
     icon: <RiGithubFill size={80} className="text-gray-600 mb-2" />,
     title: "GitHub",
+  },
+  {
+    icon: <RiPhpFill size={80} className="text-purple-600 mb-2" />,
+    title: "PHP",
+  },
+  {
+    icon: <SiMysql  size={80} className="text-blue-600 mb-2" />,
+    title: "MySQL",
+  },
+  {
+    icon: <SiPython  size={80} className="text-blue-600 mb-2" />,
+    title: "PYTHON",
+  },
+  {
+    icon: <RiJavaFill size={80} className="text-red-600 mb-2" />,
+    title: "Java",
   }
 ];
 const Skills = () => {

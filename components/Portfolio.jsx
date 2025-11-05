@@ -5,7 +5,7 @@ import image from '../public/image.png'
 const Portfolio = () => {
   return (
     <div className="portfolio min-h-screen mb-10 z-0 bg-primary text-accent">
-      <section className="portfolio-content relative z-50 w-full h-full flex flex-col items-center justify-center px-4 py-10 bg-primary">
+      <section className="portfolio-content relative z-10 w-full h-full flex flex-col items-center justify-center px-4 py-10 bg-primary">
         <h1 className="text-5xl font-extrabold text-center mb-20">My Experience</h1>
 
         <div className="portfolio-items w-full flex flex-col items-center justify-center gap-8  text-gray-100 z-10">
@@ -18,8 +18,8 @@ const Portfolio = () => {
             </div> 
 
             <div className="portfolio-info w-full">
-              
-              <div className="badges flex mb-2 space-x-2 py-4">
+
+              <div className="badges flex flex-wrap mb-2 space-x-2 py-4">
                 <span className="badge badge-outline text-gray-300">Full Stack</span>
                 <span className="badge badge-outline text-gray-300">Next.js</span>
                 <span className="badge badge-outline text-gray-300">Tailwind CSS</span>
