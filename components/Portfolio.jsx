@@ -4,9 +4,9 @@ import image from '../public/image.png'
 
 const Portfolio = () => {
   return (
-    <div className="portfolio min-h-screen flex flex-col px-4 py-10 mb-10 z-10 bg-primary text-accent">
-
-      <h1 className="text-5xl font-extrabold text-center mb-20">My Experience</h1>
+    <div className="portfolio min-h-screen mb-10 z-0 bg-primary text-accent">
+      <section className="portfolio-content relative z-50 w-full h-full flex flex-col items-center justify-center px-4 py-10 bg-primary">
+        <h1 className="text-5xl font-extrabold text-center mb-20">My Experience</h1>
 
         <div className="portfolio-items w-full flex flex-col items-center justify-center gap-8  text-gray-100 z-10">
 
@@ -37,6 +37,7 @@ const Portfolio = () => {
           </div>
 
         </div>
+      </section>
     </div>
   )
 }
